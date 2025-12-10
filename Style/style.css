@@ -1,0 +1,18 @@
+body {
+    font-family: Verdana;
+    background-color: rgb(234, 235, 154);
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid black;
+}
+
+td {
+    border: 1px solid black;
+    padding: 20px;
+}
+
+button {
+    border-radius: 5px;
+}
